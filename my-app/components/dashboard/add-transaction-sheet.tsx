@@ -93,7 +93,7 @@ export function AddExpenseSheet({
     }
 
     setSelectedType(fixedType ?? 'expense');
-    setAmountText('0.00');
+    setAmountText('');
     setSelectedCategoryId(categoryOptions[0]?.id ?? defaultCategoryId);
     setDescription('');
   }, [categoryOptions, fixedType, initialValues, visible]);
@@ -382,7 +382,7 @@ const styles = StyleSheet.create({
   },
   currencyText: {
     color: '#596645',
-    fontSize: 38,
+    fontSize: 28,
     fontWeight: '700',
     marginRight: 10,
   },
@@ -391,7 +391,7 @@ const styles = StyleSheet.create({
     borderRightWidth: 1,
     color: '#3b3d42',
     flex: 1,
-    fontSize: 58,
+    fontSize: 36,
     fontWeight: '600',
     paddingRight: 14,
   },

@@ -1,4 +1,4 @@
-export { AddExpenseSheet } from './add-expense-sheet';
+export { AddExpenseSheet } from './add-transaction-sheet';
 export { BalanceCard } from './balance-card';
 export { ComingSoonScreen } from './coming-soon-screen';
 export { DashboardTransactionRow } from './dashboard-transaction-row';

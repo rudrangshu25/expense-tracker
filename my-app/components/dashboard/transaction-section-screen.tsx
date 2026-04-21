@@ -10,7 +10,7 @@ import type { CategoryDto } from '@/types/category-api';
 import type { TransactionCategoryKey, TransactionDto, TransactionType } from '@/types/transaction-api';
 import { useAuth } from '@/hooks/use-auth';
 import { PageTitleHeader } from '@/components/ui/page-title-header';
-import { AddExpenseSheet } from './add-expense-sheet';
+import { AddExpenseSheet } from './add-transaction-sheet';
 import { ExpenseTransactionsSection } from './expense-transactions-section';
 import { FloatingActionButton } from './floating-action-button';
 import { IncomeTransactionsSection } from './income-transactions-section';

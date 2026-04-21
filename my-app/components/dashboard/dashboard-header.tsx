@@ -44,7 +44,7 @@ const styles = StyleSheet.create({
   },
   title: {
     color: '#1e1e1e',
-    fontSize: 26,
+    fontSize: 22,
     fontWeight: '800',
     letterSpacing: 0.2,
   },

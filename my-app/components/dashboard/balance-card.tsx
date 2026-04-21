@@ -47,7 +47,7 @@ const styles = StyleSheet.create({
   },
   balance: {
     color: '#ffffff',
-    fontSize: 44,
+    fontSize: 28,
     fontWeight: '800',
     letterSpacing: 0.4,
     marginTop: 8,

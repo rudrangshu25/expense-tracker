@@ -58,7 +58,7 @@ const styles = StyleSheet.create({
   },
   value: {
     color: '#2b2b2b',
-    fontSize: 29,
+    fontSize: 18,
     fontWeight: '800',
     letterSpacing: 0.2,
   },

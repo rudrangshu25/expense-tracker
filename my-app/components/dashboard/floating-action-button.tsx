@@ -9,7 +9,7 @@ type FloatingActionButtonProps = {
 export function FloatingActionButton({ bottomOffset, onPress }: FloatingActionButtonProps) {
   return (
     <Pressable onPress={onPress} style={[styles.button, { bottom: bottomOffset }]}>
-      <Ionicons name="add" size={34} color="#000000" />
+      <Ionicons name="add" size={30} color="#ffffff" />
     </Pressable>
   );
 }
@@ -17,19 +17,18 @@ export function FloatingActionButton({ bottomOffset, onPress }: FloatingActionBu
 const styles = StyleSheet.create({
   button: {
     alignItems: 'center',
-    backgroundColor: '#ffffff',
-    borderColor: '#e7e9ef',
+    backgroundColor: '#7c3aed',
+    borderColor: '#6d28d9',
     borderRadius: 32,
     borderWidth: 1,
     elevation: 8,
     height: 64,
     justifyContent: 'center',
-    left: '50%',
-    marginLeft: -32,
     position: 'absolute',
-    shadowColor: '#000000',
+    right: 20,
+    shadowColor: '#4c1d95',
     shadowOffset: { width: 0, height: 8 },
-    shadowOpacity: 0.18,
+    shadowOpacity: 0.28,
     shadowRadius: 12,
     width: 64,
     zIndex: 10,
