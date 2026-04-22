@@ -6,7 +6,6 @@ RUN npm ci
 
 WORKDIR /app
 COPY server ./server
-COPY shared ./shared
 
 WORKDIR /app/server
 RUN npm run build

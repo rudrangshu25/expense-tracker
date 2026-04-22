@@ -1,10 +1,32 @@
 import bcrypt from "bcryptjs";
 
-import { AuthResponseDto, SignInRequestDto, SignUpRequestDto, UserDto } from "../../../shared/auth";
-
 import { ApiError } from "../../utils/api-error";
 import { createAccessToken } from "../../utils/jwt";
 import { UserModel } from "./user.model";
+
+type SignInRequestDto = {
+  email: string;
+  password: string;
+};
+
+type SignUpRequestDto = {
+  name: string;
+  email: string;
+  password: string;
+};
+
+type UserDto = {
+  userId: string;
+  name: string;
+  email: string;
+  memberSince: string;
+  plan: string;
+};
+
+type AuthResponseDto = {
+  token: string;
+  user: UserDto;
+};
 
 const formatMemberSince = (value: Date): string => {
   const monthYear = new Intl.DateTimeFormat("en-US", {

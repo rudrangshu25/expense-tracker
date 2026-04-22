@@ -1,7 +1,7 @@
 import Constants from 'expo-constants';
 import { Platform } from 'react-native';
 
-const fallbackApiUrl = 'http://localhost:4000';
+const fallbackApiUrl = 'http://localhost:5000';
 
 const getExpoHostName = (): string | null => {
   const hostUri = Constants.expoConfig?.hostUri;

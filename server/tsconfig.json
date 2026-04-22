@@ -20,8 +20,7 @@
     "modules/**/*.ts",
     "types/**/*.d.ts",
     "types/**/*.ts",
-    "utils/**/*.ts",
-    "../shared/**/*.ts"
+    "utils/**/*.ts"
   ],
   "exclude": ["node_modules", "dist"]
 }
